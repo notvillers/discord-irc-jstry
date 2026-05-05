@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This is a fork, the original one sucks because of the old DiscordJS lib, this one is vibecoded to catch the errors.
+
 [![Coverage Status](https://coveralls.io/repos/github/reactiflux/discord-irc/badge.svg?branch=main)](https://coveralls.io/github/reactiflux/discord-irc?branch=main)
 
 > Connects [Discord](https://discord.com/) and [IRC](https://www.ietf.org/rfc/rfc1459.txt) channels by sending messages back and forth.
