@@ -1,0 +1,14 @@
+May 05 12:39:39 atw-villers discord-irc[41571]: /usr/local/lib/node_modules/discord-irc/node_modules/discord.js/src/client/actions/Action.js:27
+May 05 12:39:39 atw-villers discord-irc[41571]:     const existing = manager.cache.get(id);
+May 05 12:39:39 atw-villers discord-irc[41571]:                              ^
+May 05 12:39:39 atw-villers discord-irc[41571]: TypeError: Cannot read properties of undefined (reading 'cache')
+May 05 12:39:39 atw-villers discord-irc[41571]:     at MessageUpdateAction.getPayload (/usr/local/lib/node_modules/discord-irc/node_modules/discord.js/src/client/actions/Action.js:27:30)
+May 05 12:39:39 atw-villers discord-irc[41571]:     at MessageUpdateAction.getMessage (/usr/local/lib/node_modules/discord-irc/node_modules/discord.js/src/client/actions/Action.js:55:12)
+May 05 12:39:39 atw-villers discord-irc[41571]:     at MessageUpdateAction.handle (/usr/local/lib/node_modules/discord-irc/node_modules/discord.js/src/client/actions/MessageUpdate.js:10:28)
+May 05 12:39:39 atw-villers discord-irc[41571]:     at module.exports [as MESSAGE_UPDATE] (/usr/local/lib/node_modules/discord-irc/node_modules/discord.js/src/client/websocket/handlers/MESSAGE_UPDATE.js:6:57)
+May 05 12:39:39 atw-villers discord-irc[41571]:     at WebSocketManager.handlePacket (/usr/local/lib/node_modules/discord-irc/node_modules/discord.js/src/client/websocket/WebSocketManager.js:384:31)
+May 05 12:39:39 atw-villers discord-irc[41571]:     at WebSocketShard.onPacket (/usr/local/lib/node_modules/discord-irc/node_modules/discord.js/src/client/websocket/WebSocketShard.js:444:22)
+May 05 12:39:39 atw-villers discord-irc[41571]:     at WebSocketShard.onMessage (/usr/local/lib/node_modules/discord-irc/node_modules/discord.js/src/client/websocket/WebSocketShard.js:301:10)
+May 05 12:39:39 atw-villers discord-irc[41571]:     at WebSocket.onMessage (/usr/local/lib/node_modules/discord-irc/node_modules/ws/lib/event-target.js:132:16)
+May 05 12:39:39 atw-villers discord-irc[41571]:     at WebSocket.emit (node:events:507:28)
+May 05 12:39:39 atw-villers discord-irc[41571]:     at Receiver.receiverOnMessage (/usr/local/lib/node_modules/discord-irc/node_modules/ws/lib/websocket.js:1070:20)
